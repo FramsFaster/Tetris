@@ -1,0 +1,14 @@
+C:\Users\Frams\source\repos\tetris4\tetris4\bin\Debug\net8.0\tetris4.exe
+C:\Users\Frams\source\repos\tetris4\tetris4\bin\Debug\net8.0\tetris4.deps.json
+C:\Users\Frams\source\repos\tetris4\tetris4\bin\Debug\net8.0\tetris4.runtimeconfig.json
+C:\Users\Frams\source\repos\tetris4\tetris4\bin\Debug\net8.0\tetris4.dll
+C:\Users\Frams\source\repos\tetris4\tetris4\bin\Debug\net8.0\tetris4.pdb
+C:\Users\Frams\source\repos\tetris4\tetris4\obj\Debug\net8.0\tetris4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Frams\source\repos\tetris4\tetris4\obj\Debug\net8.0\tetris4.AssemblyInfoInputs.cache
+C:\Users\Frams\source\repos\tetris4\tetris4\obj\Debug\net8.0\tetris4.AssemblyInfo.cs
+C:\Users\Frams\source\repos\tetris4\tetris4\obj\Debug\net8.0\tetris4.csproj.CoreCompileInputs.cache
+C:\Users\Frams\source\repos\tetris4\tetris4\obj\Debug\net8.0\tetris4.dll
+C:\Users\Frams\source\repos\tetris4\tetris4\obj\Debug\net8.0\refint\tetris4.dll
+C:\Users\Frams\source\repos\tetris4\tetris4\obj\Debug\net8.0\tetris4.pdb
+C:\Users\Frams\source\repos\tetris4\tetris4\obj\Debug\net8.0\tetris4.genruntimeconfig.cache
+C:\Users\Frams\source\repos\tetris4\tetris4\obj\Debug\net8.0\ref\tetris4.dll
